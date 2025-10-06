@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Agbalumo&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Titan+One&display=swap"
+        rel="stylesheet">
+    <title>Cleaning Pro</title>
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo"> <!--<img src="logo.png" alt="">-->CleanPro</div>
+        <nav>
+            <ul>
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <a href="#quote" class="btn-quote">Get Free Quote</a>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Professional Cleaning Services <br><span>You Can Trust</span></h1>
+            <p>Transform your space with our expert cleaning team. Reliable, thorough, and eco-friendly cleaning solutions
+                for homes and offices.</p>
+            <div class="hero-buttons">
+                <a href="#quote" class="btn-main">Get Free Quote</a>
+                <a href="#book" class="btn-secondary">Book Now</a>
+            </div>
+            <div class="stats">
+                <div><strong>500+</strong><br>Happy Clients</div>
+                <div><strong>5★</strong><br>Average Rating</div>
+                <div><strong>24/7</strong><br>Support Available</div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Floating Buttons -->
+    <a href="https://wa.me/1234567890" class="whatsapp-btn"><img src="whatsapp (1).png" alt=""></a>
+    <a href="#chat" class="chat-btn"><img src="telephone.png" alt="">Talk with Us</a>
+
+    <section class="services" id="services">
+        <div class="services-header">
+            <h2>Our Cleaning Services</h2>
+            <p>
+                From regular maintenance to deep cleaning, we provide comprehensive
+                solutions for all your cleaning needs.
+            </p>
+        </div>
+    
+        <div class="services-grid">
+            <!-- Card 1 -->
+            <div class="service-card">
+                <div class="icon"><img src="building.png" alt=""></div>
+                <h3>Office Cleaning</h3>
+                <p>
+                    Professional commercial cleaning services to keep your workplace spotless and productive.
+                </p>
+                <ul>
+                    <li>Daily maintenance</li>
+                    <li>Deep sanitization</li>
+                    <li>Flexible scheduling</li>
+                </ul>
+                <a href="#quote" class="btn-outline">Request Quote</a>
+            </div>
+    
+            <!-- Card 2 -->
+            <div class="service-card">
+                <div class="icon"><img src="residential-home.png" alt=""></div>
+                <h3>Residential Cleaning</h3>
+                <p>
+                    Comprehensive home cleaning services tailored to your family's needs and schedule.
+                </p>
+                <ul>
+                    <li>Weekly/monthly plans</li>
+                    <li>Eco-friendly products</li>
+                    <li>Trusted staff</li>
+                </ul>
+                <a href="#quote" class="btn-outline">Request Quote</a>
+            </div>
+    
+            <!-- Card 3 -->
+            <div class="service-card">
+                <div class="icon"><img src="carpet.png" alt=""></div>
+                <h3>Carpet Cleaning</h3>
+                <p>
+                    Deep steam cleaning and stain removal to restore your carpets to like-new condition.
+                </p>
+                <ul>
+                    <li>Steam cleaning</li>
+                    <li>Stain removal</li>
+                    <li>Pet odor treatment</li>
+                </ul>
+                <a href="#quote" class="btn-outline">Request Quote</a>
+            </div>
+    
+            <!-- Card 4 -->
+            <div class="service-card">
+                <div class="icon"><img src="home.png" alt=""></div>
+                <h3>Deep Cleaning</h3>
+                <p>
+                    Thorough one-time cleaning perfect for move-ins, move-outs, or seasonal deep cleans.
+                </p>
+                <ul>
+                    <li>Complete sanitization</li>
+                    <li>Hard-to-reach areas</li>
+                    <li>Post-construction cleanup</li>
+                </ul>
+                <a href="#quote" class="btn-outline">Request Quote</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="quote-form-section">
+    <div class="form-header">
+        <h2>Get Your Free Quote Today</h2>
+        <p>Tell us about your cleaning needs and we'll provide a customized quote within 24 hours.</p>
+    </div> 
+        <form>
+            <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" placeholder="Enter your full name" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" placeholder="(555) 123-4567" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" placeholder="your@email.com" required>
+            </div>
+            <div class="form-group">
+                <label for="service">Service Needed *</label>
+                <select id="service" required>
+                    <option value="">Select a service</option>
+                    <option>Residential Cleaning</option>
+                    <option>Office Cleaning</option>
+                    <option>Deep Cleaning</option>
+                    <option>Carpet Cleaning</option>
+                </select>
+            </div>
+            <div class="form-group full">
+                <label for="date">Preferred Date</label>
+                <input type="date" id="date">
+            </div>
+            <div class="form-group full">
+                <label for="details">Additional Details</label>
+                <textarea id="details" maxlength="500"
+                    placeholder="Tell us more about your cleaning needs, property size, special requirements, etc. (max 500 characters)"></textarea>
+                <small>0/500 characters</small>
+            </div>
+    
+            <div class="button-container">
+                <button type="submit" class="submit-btn">➤ Get Free Quote</button>
+            </div>
+        </form>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <h2>What Our Clients Say</h2>
+            <p>Don't just take our word for it. Here's what our satisfied customers have to say about our cleaning services.
+            </p>
+    
+            <div class="testimonial-cards">
+                <!-- Card 1 -->
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"CleanPro has been cleaning our office for over a year now. Their attention to detail is incredible,
+                        and our workspace has never looked better. The team is professional, reliable, and always goes above
+                        and beyond."</p>
+                    <div class="client-info">
+                        <img src="client3.jpg" alt="Client">
+                        <div>
+                            <strong>Sarah Johnson</strong>
+                            <span>Office Manager</span><br>
+                            <a href="#">TechStart Inc.</a>
+                        </div>
+                    </div>
+                </div>
+    
+                <!-- Card 2 -->
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"After trying several cleaning services, CleanPro is by far the best. They use eco-friendly products
+                        which is important for our family, and they're incredibly thorough. I highly recommend them to
+                        anyone looking for quality cleaning services."</p>
+                    <div class="client-info">
+                        <img src="client2.jpg" alt="Client">
+                        <div>
+                            <strong>Michael Chen</strong>
+                            <span>Homeowner</span><br>
+                            <a href="#">Residential Client</a>
+                        </div>
+                    </div>
+                </div>
+    
+                <!-- Card 3 -->
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"We manage multiple properties and CleanPro handles all our cleaning needs perfectly. They're
+                        flexible with scheduling, their pricing is fair, and the quality is consistently excellent. Our
+                        tenants love them!"</p>
+                    <div class="client-info">
+                        <img src="client1.jpg" alt="Client">
+                        <div>
+                            <strong>Joshua Rodriguez</strong>
+                            <span>Property Manager</span><br>
+                            <a href="#">Downtown Apartments</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="before-after-section">
+        <h2>See the Difference We Make</h2>
+        <p>
+            Our professional cleaning transforms spaces completely. See the dramatic
+            before and after results from our recent projects.
+        </p>
+    
+        <!-- Image Container -->
+        <div class="image-comparison">
+            <div class="image-box">
+                <span class="tag before">Before</span>
+                <img id="before-img" src="beforeoffice.jpg" alt="Before Cleaning" />
+            </div>
+            <div class="image-box">
+                <span class="tag after">After</span>
+                <img id="after-img" src="afteroffice.jpg" alt="After Cleaning" />
+            </div>
+        </div>
+    
+        <!-- Caption -->
+        <h3 id="caption">Office Deep Clean</h3>
+    
+        <!-- Navigation Buttons -->
+        <div class="buttons">
+            <button class="active" onclick="changeProject('office')">Office Deep Clean</button>
+            <button onclick="changeProject('carpet')">Carpet Restoration</button>
+            <button onclick="changeProject('kitchen')">Kitchen Deep Clean</button>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="cta-container">
+            <h2>Ready to Experience the CleanPro Difference?</h2>
+            <p class="cta-text">
+                Join hundreds of satisfied customers who trust us with their cleaning needs.
+                Get your free quote today and see why we're the top choice for professional
+                cleaning services.
+            </p>
+    
+            <!-- Buttons -->
+            <div class="cta-buttons">
+                <a href="#" class="btn btn-outline"><img src="contact-form.png" alt=""> Get Free Quote</a>
+                <a href="tel:5551234567" class="btn btn-primary"><img src="telephone.png" alt=""> Call Now: (555) 123-4567</a>
+            </div>
+    
+            <!-- Features -->
+            <div class="cta-features">
+                <div class="feature">
+                    <img src="shield.png" alt="">
+                    <p>Fully Insured & Bonded</p>
+                </div>
+                <div class="feature">
+                    <img src="clock (1).png" alt="">
+                    <p>24-Hour Response</p>
+                </div>
+                <div class="feature">
+                    <img src="leaf.png" alt="">
+                    <p>Eco-Friendly Products</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Left Column -->
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <img src="logo.png" alt="CleanPro Logo" />
+                    <span class="brand">CleanPro</span>
+                </div>
+                <p>
+                    Professional cleaning services you can trust. We make your space spotless
+                    with eco-friendly products and experienced staff.
+                </p>
+                <div class="social-icons">
+                    <a href="#"><img src="telephone.png" alt=""></a>
+                    <a href="#"><img src="mail (2).png" alt=""></a>
+                    <a href="#"><img src="facebook (2).png" alt=""></a>
+                    <a href="#"><img src="instagram (1).png" alt=""></a>
+                </div>
+            </div>
+    
+            <!-- Services Column -->
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#">Office Cleaning</a></li>
+                    <li><a href="#">Residential Cleaning</a></li>
+                    <li><a href="#">Carpet Cleaning</a></li>
+                    <li><a href="#">Deep Cleaning</a></li>
+                </ul>
+            </div>
+    
+            <!-- Contact Column -->
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><img src="telephone.png" alt=""> (555) 123-4567</li>
+                    <li><img src="mail (2).png" alt=""> info@cleanpro.com</li>
+                    <li><img src="location (1).png" alt=""> 123 Clean Street, Downtown</li>
+                </ul>
+            </div>
+        </div>
+    
+        <!-- Bottom Bar -->
+        <div class="footer-bottom">
+            <p>© 2025 CleanPro Services. All rights reserved.</p>
+            <a href="https://ntokozo.com">Website Built by Ntokozo</a>
+        </div>
+    </footer>
+
+
+
+
+
+</body>
+</html>
